@@ -1,22 +1,42 @@
-<h1 align="center">Hi 👋, I'm Elmer Alvarado</h1>
-<h3 align="center">A passionate frontend developer from Guagua</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=elmeralvarado-lvcc&label=Profile%20views&color=0e75b6&style=flat" alt="elmeralvarado-lvcc" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=elmeralvarado-lvcc" alt="elmeralvarado-lvcc" /></a> </p>
-
-- 🔭 I’m currently working on **AppDev1**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <a href="https://yuna0x0.com">
+    <img src="https://i.pinimg.com/originals/e8/f4/53/e8f453469a3ec97ecd354df465d73913.gif" alt="Banner" width="50%">
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<h1 align="center">hi, i'm <a href="https://yuna0x0.com">yuna0x0</a>!</h1>
+<p align="center">
+  <a href="https://yuna0x0.com">
+    <img src="https://yuna0x0.com/88x31.webp" alt="yuna0x0">
+  </a>
+</p>
+<h3 align="center">welcome to my GitHub profile :3</h3>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=elmeralvarado-lvcc&show_icons=true&locale=en&layout=compact" alt="elmeralvarado-lvcc" /></p>
+<p align="center">i'm a catgirl researcher in ai / infosec, game dev and content creation～☆</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=elmeralvarado-lvcc&show_icons=true&locale=en" alt="elmeralvarado-lvcc" /></p>
+<p align="center">
+  <strong><a href="https://yuna0x0.com">Website</a></strong> |
+  <strong><a href="https://x.com/yunaNULL">Twitter</a></strong> |
+  <strong><a href="https://bsky.app/profile/yuna0x0.com">Bluesky</a></strong> |
+  <strong><a href="https://discord.gg/nYXzaUS">Discord</a></strong> |
+  <strong><a href="https://yuna0x0.com/yuna0x0.asc">PGP</a></strong>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=elmeralvarado-lvcc&" alt="elmeralvarado-lvcc" /></p>
+<p align="center">
+  <a href="https://github.com/yuna0x0"><img src="https://github-readme-stats.vercel.app/api?username=elmeralvarado-lvcc" alt="yuna0x0's github stats"></a>
+</p>
 
+<!--
+**yuna0x0/yuna0x0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
